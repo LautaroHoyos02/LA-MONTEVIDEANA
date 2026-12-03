@@ -1,6 +1,6 @@
-# La Montevideana
+# La Montevideana · Heladería
 
-Catálogo de productos envasados por caja o bulto, con compra minorista sin cuenta y acceso mayorista mediante aprobación. El pedido se consulta por WhatsApp con la sucursal elegida. No hay pagos en la página.
+Heladería con venta minorista y mayorista de helados envasados por caja o bulto, con compra minorista sin cuenta y acceso mayorista mediante aprobación. El pedido se consulta por WhatsApp con la sucursal elegida. No hay pagos en la página.
 
 ## Activación de cuentas: pendiente de SQL
 

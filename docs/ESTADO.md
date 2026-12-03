@@ -21,3 +21,7 @@ Se corrige una carrera entre la carga posterior al login y el evento SIGNED_IN: 
 Se reconoce `otp_expired` y otros errores de callback en query/hash antes de iniciar el SDK. Se retiran los parámetros de error y se abre la pantalla de confirmación, sin reflejar descripciones externas ni modificar enlaces válidos de PKCE o sesiones. Se incorpora reenvío manual de confirmación mediante el SDK, respuesta neutral y espera mínima entre solicitudes. No se envía correo al abrir la página ni se cambian confirmaciones o roles desde el navegador.
 
 La URL de Cloudflare observada en la captura del propietario es `https://la-montevideana.pages.dev/`.
+
+## 3 de diciembre de 2026 — Identidad como heladería
+
+La presentación comercial pasa a Heladería La Montevideana. Se actualizan marca textual, encabezado, portada, buscador, catálogo, Sobre nosotros, pie de página y metadatos. La venta minorista y mayorista, unidades por caja/bulto, cuentas, precios y pedidos por WhatsApp conservan su funcionamiento. El cambio no requiere SQL ni modifica datos comerciales en Supabase.
